@@ -1,6 +1,6 @@
                                                    Icp1
 Question-1:
- Difference between python 2 and 3 versions?
+ Difference between python 2.x and 3.x versions?
 1. In python 2.x version the strings are stored as ASCII by default, in python 3.x version the strings are stored as Unicode by default.
 
 2. In python 2.x version the calculation rounds to a nearest whole number where as in python 3.x version it rounds to a exact integer. 
